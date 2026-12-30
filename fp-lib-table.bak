@@ -1,5 +1,0 @@
-(fp_lib_table
-	(version 7)
-	(lib (name "BC075-04-A-L-A_REVC2") (type "KiCad") (uri "${KIPRJMOD}/BC075-04-A-L-A_REVC2") (options "") (descr ""))
-	(lib (name "FTSH-102-01-F-DH-TR") (type "KiCad") (uri "${KIPRJMOD}/FTSH-102-01-F-DH-TR") (options "") (descr ""))
-)
