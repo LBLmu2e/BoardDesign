@@ -1,4 +1,0 @@
-(fp_lib_table
-	(version 7)
-	(lib (name "HVDB") (type "KiCad") (uri "${KIPRJMOD}/HVDB.pretty") (options "") (descr ""))
-)
